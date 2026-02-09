@@ -1,0 +1,10 @@
+# Backend
+backend/target/
+backend/.idea/
+
+# Frontend
+frontend_final/node_modules/
+
+# Common
+.env
+.DS_Store
